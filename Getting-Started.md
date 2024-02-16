@@ -18,7 +18,7 @@
 
 **It's important to keep the size of the fog actor some multiple of the canvas render texture. In my case, I created a fog object with a size of `8192x8192`, which is 4x the size of the canvas render textures included with the plugin (`2048 x 2048`). This lets me use a `Scaling` value of `0.25` on the `GlobalVisionManager` and have things be drawn exactly where they are in world space.**
 
-5. Move the rectangle to an `X, Y` location **half its size**. This is set the lower left corner at the world origin.
+5. Move the rectangle to an `X, Y` location **half its size**. (For a rectangle of size `8192x8192` that means moving it to a world coordinate of `4096x4096`) This is set the lower left corner at the world origin.
 
 ![image](https://github.com/HeyZoos/OpenRTSVision/assets/9408481/9ba4ec72-9467-42a5-b4b9-75d264e51fc6)
 
