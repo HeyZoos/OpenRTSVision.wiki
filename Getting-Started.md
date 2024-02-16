@@ -26,7 +26,7 @@
 
 1. Add a `VisionManager` component to the actor blueprint you wish to provide vision with.
 
-2. Add at least one of the `VisionBase` components, these different line of sight implementations. For example, I've added two components:
+2. Add at least one of the `VisionBase` components, these are different line of sight implementations. For example, I've added two components:
 - `VisionCone`
 - `VisionCircle`
 
